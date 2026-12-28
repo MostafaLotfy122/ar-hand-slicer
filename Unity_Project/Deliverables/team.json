@@ -1,0 +1,10 @@
+{
+  "course": "Multimedia and Virtual Reality - Final Project",
+  "university": "",
+  "members": [
+    {"name": "Member 1", "id": "000000000", "role": "Camera, hand tracking and the link to Unity (hand_tracker.py, HandTrackingReceiver.cs)"},
+    {"name": "Member 2", "id": "000000000", "role": "The blade: swipe detection and smoothing (SwipeTracker.cs, OneEuroFilter.cs)"},
+    {"name": "Member 3", "id": "000000000", "role": "Cubes and judging the cuts (TargetSpawner.cs, Target.cs)"},
+    {"name": "Member 4", "id": "000000000", "role": "Beat, game flow and score (BeatConductor.cs, GameManager.cs)"}
+  ]
+}

@@ -1,0 +1,12 @@
+id,beat,scheduled_time,hand,direction,col,row,result,cut_by,timing_error_ms,swipe_speed,angle_error_deg,latency_ms
+0,8,4,Right,Any,-1,1,Hit,Right,-227.332,0.593,,76.482
+1,10,5,Right,Any,-1,1,Hit,Right,-222.557,0.727,,96.738
+2,12,6,Right,Any,-1,1,Hit,Right,-124.305,0.357,,70.722
+3,14,7,Right,Any,-1,1,Hit,Right,-480.575,0.532,,71.897
+4,16,8,Right,Any,-1,1,Hit,Right,-555.183,0.946,,67.574
+5,18,9,Right,Any,-1,1,Hit,Right,-100.935,0.886,,71.06
+6,20,10,Right,Any,-1,1,Hit,Right,-545.439,0.928,,64.13
+7,22,11,Right,Any,-1,1,Hit,Right,-521.256,0.97,,68.149
+8,24,12,Right,Any,-1,1,Hit,Right,-67.645,1.2,,96.794
+9,26,13,Right,Any,-1,1,Hit,Right,170.04,1.723,,68.06
+10,28,14,Right,Any,-1,1,Hit,Right,360.974,1.709,,61.688

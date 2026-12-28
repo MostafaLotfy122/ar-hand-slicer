@@ -1,0 +1,48 @@
+# Unity
+/Unity_Project/[Ll]ibrary/
+/Unity_Project/[Tt]emp/
+/Unity_Project/[Oo]bj/
+/Unity_Project/[Bb]uild/
+/Unity_Project/[Bb]uilds/
+/Unity_Project/[Ll]ogs/
+/Unity_Project/[Uu]ser[Ss]ettings/
+/Unity_Project/[Mm]emoryCaptures/
+/Unity_Project/[Rr]ecordings/
+/Unity_Project/Assets/_Recovery/
+/Unity_Project/Assets/_Recovery.meta
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
